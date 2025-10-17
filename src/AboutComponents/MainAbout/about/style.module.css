@@ -1,0 +1,79 @@
+.about_container {
+	width: 90%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 100px;
+	margin-top: 100px;
+	background: url(./images/background.png) no-repeat;
+	background-size: cover;
+}
+.about_innerContainer {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap:30px;
+}
+.header_about {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+.header_text p{
+	font-size: 20px;
+	color: #797C86;
+	margin: 0;
+	padding: 0;
+}
+.header_text h2{
+	font-size: 58px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+	text-transform: uppercase;
+}
+.demian_awards {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+}
+.awards_container {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: center;
+	background-color: #0E0E10;
+	border: 1px solid #1C1C21;
+	border-radius: 12px;
+	padding: 24px 30px;
+	width: 200px
+}
+.awards_container p {
+	font-size: 48px;
+	color: #fff;
+}
+.awards_container span {
+	color: #797C86;
+	font-size: 18px;
+}
+.for_design {
+	width: 100%;
+	display: flex;
+	align-items:center;
+	justify-content: space-between;
+	padding-top: 380px;
+}
+.for_design p {
+	display: inline-block;
+	font-size: 18px;
+	text-transform: uppercase;
+	font-weight: 400;
+	color: #797C86;
+	width: 220px;
+	padding-right: 40px
+}
+.for_design img {
+	padding-left: 20px
+}

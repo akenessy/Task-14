@@ -1,0 +1,126 @@
+.services_container {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: 150px;
+}
+.services_header {
+	width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+	padding-bottom: 40px;
+}
+.header_text h2{
+	font-size: 58px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+}
+.header_text p{
+	font-size: 20px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+	color: #797C86;
+}
+.header_buttons {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+}
+.header_buttons button {
+	padding: 16px 24px;
+}
+.header_buttons div{
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 16px;
+	padding: 10px;
+	border-radius: 50px;
+	border: 1px solid #1C1C21;
+}
+.header_buttons div button {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	padding: 14px;
+	border-radius: 60%;
+	border: 1px solid #1C1C21;
+}
+.header_buttons div button img{
+	height: 17px;
+	filter: invert();
+}
+.services_main {
+	width: 90%;
+    display: flex;
+	justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+	padding-top: 60px;
+	border-top: 1px solid #1C1C21;
+}
+.service_events h3 {
+	color: #797C86;
+	font-size: 44px;
+	font-weight: normal;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 0;
+	margin: 0;
+}
+.service_events a {
+	width: 130px;
+	display: flex;
+	align-items: center;
+}
+.service_events p {
+	width: 95%;
+	font-size: 18px;
+	font-weight: 400;
+	color: #797C86;
+	margin: 14px 0px 40px 0px;
+}
+.service_highlight{
+	width: 95%;
+}
+.service_highlight p {
+	color: #CACACE;
+	font-size: 18px;
+	font-weight: 500;
+	margin-bottom:20px;
+}
+.service_highlight ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+.service_highlight ul li{
+	margin: 0;
+	display: flex;
+	align-items: center;
+	text-transform: uppercase;
+	font-size: 18px;
+	font-weight: 400;
+	color: #AFB0B6;
+	padding: 18px 20px;
+	border: 1px solid #1C1C21;
+}
+.image_container {
+	height: 100%;
+}
+.image_container img{
+ 	height: 100%;
+}

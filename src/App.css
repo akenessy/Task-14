@@ -1,0 +1,46 @@
+.container.Dark {
+	background-color: #070708;
+}
+.container.Light {
+	background-color: #F5EFFF;
+	color: #070708;
+	outline: 1 !important;
+}
+.container.Light > a {
+	filter: invert();
+  }
+.page {
+	
+	transition: all 1s ease;
+	display: none;
+	animation: hide 1s;
+	/* display: none */
+}
+  
+.page.active {
+	display: block;
+	/* display: block; */
+	transition: all 1s ease;
+	animation: shows 1s;
+	
+}
+@keyframes shows {
+
+	from {
+		opacity: 0;
+	}
+	
+	to {
+		opacity: 1;
+	}
+}
+@keyframes hide {
+
+	from {
+		opacity: 1;
+	}
+	
+	to {
+		opacity: 0;
+	}
+}

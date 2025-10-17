@@ -1,0 +1,143 @@
+.about_container {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 150px;
+}
+.header_about {
+	width: 90%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
+.header_about button {
+	padding:16px 24px;
+}
+.header_text {
+	padding: 40px 0;
+}
+.header_text p{
+	font-size: 20px;
+	color: #797C86;
+	margin: 0;
+	padding: 0;
+}
+.header_text h2{
+	font-size: 58px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+}
+.info_container {
+	width: 90%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	gap: 170px;
+	padding: 60px 0;
+	border-top: 1px solid #1C1C21;
+}
+.introduction {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: flex-start;
+	gap: 120px;
+}
+.introduction h3 {
+	font-size: 30px;
+	font-weight: normal;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	margin-bottom: 20px;
+}
+.introduction img {
+	width: 40px;
+	margin-right: 10px;
+}
+.introduction p{
+	font-size: 18px;
+	color: #AFB0B6;
+}
+.contact_info {
+    display: flex;
+    flex-direction: column;
+	gap: 30px;
+}
+.contact_info h3 {
+	font-size: 30px;
+	font-weight: normal;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+}
+.contact_info img {
+	width: 40px;
+}
+.contact_wrapper {
+	display: flex;
+    flex-direction: row;
+	justify-content: space-between;
+	margin-bottom: 30px;
+}
+.contact_wrapper div {
+	width: 100%;
+}
+.contact_wrapper h4{
+	font-size: 18px;
+	font-weight: normal;
+	color: #E4E4E6;
+	margin-bottom: 20px;
+}
+.contact_wrapper p{
+	font-size: 20px;
+	color: #AFB0B6;
+}
+.social_wrapper {
+	display: flex;
+    flex-direction: row;
+	justify-content: space-between;
+}
+.social_icons {
+	display: flex;
+    flex-direction: row;
+	justify-content: flex-start;
+	align-items: center;
+	border-radius: 50px;
+	border: 1px solid #1C1C21;
+	padding: 10px 10px;
+	gap: 10px;
+}
+.social_icons a {
+	margin: 0;
+	padding: 0;
+	display: inline;
+	width: 48px;
+	height: 48px;
+	transition: filter 0.3s ease;
+}
+.social_icons a:hover {
+	filter: invert();
+}
+.social_icons img {
+	margin: 0;
+	padding: 0;
+	width: 48px;
+}
+.social_buttons {
+	width: 65%;
+	display: flex;
+    flex-direction: row;
+	justify-content: flex-start;
+	align-items: center;
+	gap: 20px;
+}
+.social_wrapper button {
+	padding: 18px 0;
+	width: 213px;
+}

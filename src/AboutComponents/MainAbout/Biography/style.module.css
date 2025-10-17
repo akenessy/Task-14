@@ -1,0 +1,22 @@
+.bio_container {
+	width: 90%;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	align-items: flex-start;
+	padding: 75px 0;
+	border-top: 1px solid #1C1C21;
+	border-bottom: 1px solid #1C1C21;
+	margin-bottom: 75px;
+}
+.bio_container h2 {
+	font-size: 44px;
+	font-weight: 500;
+	color: #797C86;
+	text-transform: uppercase;
+}
+.bio_container p {
+	font-size: 20px;
+	font-weight: 400;
+	color: #797C86;
+}
